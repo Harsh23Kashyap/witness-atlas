@@ -1,0 +1,842 @@
+[
+  {
+    "id": "airplane/airplane_0707.ply",
+    "shard": 0,
+    "index": 86,
+    "label": 0,
+    "selection_hash": "008e61718db4a8bc52d4be9bf8d1eb9958e5ce014704fb5efa75ff3272bb1e54"
+  },
+  {
+    "id": "airplane/airplane_0669.ply",
+    "shard": 0,
+    "index": 391,
+    "label": 0,
+    "selection_hash": "0429ea33373e462ab6a97e0d95f8f7f4f5c77309b85f9dff24eee3deba8ff12d"
+  },
+  {
+    "id": "airplane/airplane_0676.ply",
+    "shard": 0,
+    "index": 49,
+    "label": 0,
+    "selection_hash": "044c14ebb87b6881a9ad52047d70256b92a55b47aa84112f54f9cb73f97ab8c6"
+  },
+  {
+    "id": "bathtub/bathtub_0137.ply",
+    "shard": 0,
+    "index": 190,
+    "label": 1,
+    "selection_hash": "053bb52efae6d0c298149c2ea4144f8ca1537c07b769837b88c1294d6813e6ea"
+  },
+  {
+    "id": "bathtub/bathtub_0141.ply",
+    "shard": 0,
+    "index": 1788,
+    "label": 1,
+    "selection_hash": "0a879589b9a22a101ef7de261fb1b504d9eac6b56ae61d8edf1760433fe1fa23"
+  },
+  {
+    "id": "bathtub/bathtub_0114.ply",
+    "shard": 0,
+    "index": 764,
+    "label": 1,
+    "selection_hash": "0e37bf662b4764acb18367ddd95999869a478e6c08b6e1ffd6bf32cff6ee6e46"
+  },
+  {
+    "id": "bed/bed_0572.ply",
+    "shard": 0,
+    "index": 1416,
+    "label": 2,
+    "selection_hash": "007cad70cd4ddd7c8eec1e851d98213f20714e13084cfb851eb42ad08050a343"
+  },
+  {
+    "id": "bed/bed_0565.ply",
+    "shard": 0,
+    "index": 1576,
+    "label": 2,
+    "selection_hash": "08cef3a87f4d380114f90b6c4776fcd9c2c4cfd31b67223965e7d34f278c0697"
+  },
+  {
+    "id": "bed/bed_0538.ply",
+    "shard": 0,
+    "index": 1159,
+    "label": 2,
+    "selection_hash": "0a22068d66ec49167094d0486bcd63631e8ce5395a734dc2942a81cdc63e4ceb"
+  },
+  {
+    "id": "bench/bench_0174.ply",
+    "shard": 0,
+    "index": 1846,
+    "label": 3,
+    "selection_hash": "0b09fc4aea16c3b520d12c4260da6c2fcfc2fd583bec99ea24e762a031da4fbd"
+  },
+  {
+    "id": "bench/bench_0176.ply",
+    "shard": 0,
+    "index": 1077,
+    "label": 3,
+    "selection_hash": "20f4517d7e3defd4baf72c2310a31d446fa9ae8cd9ab0351a41e2a47768307a2"
+  },
+  {
+    "id": "bench/bench_0179.ply",
+    "shard": 0,
+    "index": 113,
+    "label": 3,
+    "selection_hash": "23fe4cf32f3c91ee68089b240a43ec773c58df25d327a084129c85c41feda9a3"
+  },
+  {
+    "id": "bookshelf/bookshelf_0641.ply",
+    "shard": 0,
+    "index": 608,
+    "label": 4,
+    "selection_hash": "0cdeeb73e51b01964fc179ed00915b9b03fce28bf81efe7ef53cba5f5bae7a6d"
+  },
+  {
+    "id": "bookshelf/bookshelf_0625.ply",
+    "shard": 0,
+    "index": 914,
+    "label": 4,
+    "selection_hash": "0d755416f39f49c47793b073d1f3c8404d569e70c176c34a99a37555d25ce6d7"
+  },
+  {
+    "id": "bookshelf/bookshelf_0621.ply",
+    "shard": 0,
+    "index": 1657,
+    "label": 4,
+    "selection_hash": "0e5ca5a901aa05a11a6ef65982861047fe88a561b313be7b73f1c7907ec78681"
+  },
+  {
+    "id": "bottle/bottle_0361.ply",
+    "shard": 1,
+    "index": 335,
+    "label": 5,
+    "selection_hash": "09b6a4c18c646e02fd872de23aeb5b01efc239cc1462e80cf84a6abb8eccd1e1"
+  },
+  {
+    "id": "bottle/bottle_0391.ply",
+    "shard": 0,
+    "index": 985,
+    "label": 5,
+    "selection_hash": "0a7e3bfe6f7659f346aa0e5f98fa710ace4be2d0327ce19b46f43ac424eeba57"
+  },
+  {
+    "id": "bottle/bottle_0413.ply",
+    "shard": 0,
+    "index": 844,
+    "label": 5,
+    "selection_hash": "0c2eae4e3d5d5134e4eae3a53fc7ade89bbd3e8836ca802872f41c077a0e282b"
+  },
+  {
+    "id": "bowl/bowl_0084.ply",
+    "shard": 0,
+    "index": 336,
+    "label": 6,
+    "selection_hash": "04507605b615827de66c8afa9fd1e2528c60298d855806b00cb5eab541dc6222"
+  },
+  {
+    "id": "bowl/bowl_0079.ply",
+    "shard": 0,
+    "index": 301,
+    "label": 6,
+    "selection_hash": "163a14489401414236266c58327173d8c92ba6d02bf1343bbeab183368144eae"
+  },
+  {
+    "id": "bowl/bowl_0077.ply",
+    "shard": 0,
+    "index": 1808,
+    "label": 6,
+    "selection_hash": "17980221c5b42e2bd57e3d115b078fde87705ee0466935b371f6f43c0b5ed4b7"
+  },
+  {
+    "id": "car/car_0249.ply",
+    "shard": 0,
+    "index": 188,
+    "label": 7,
+    "selection_hash": "003740539f72d00dac68e54b3c4ff073ea19e785e01c5ebff0047c73983fa398"
+  },
+  {
+    "id": "car/car_0232.ply",
+    "shard": 0,
+    "index": 516,
+    "label": 7,
+    "selection_hash": "0152c1033e567754951fa4c2b9e48466a25fb49e350fa7e16583b390e30c8b6c"
+  },
+  {
+    "id": "car/car_0205.ply",
+    "shard": 1,
+    "index": 330,
+    "label": 7,
+    "selection_hash": "03a7fbc8694b72b11d999483ad4bf74ed95071c764b9e1dc307c2a85b263710a"
+  },
+  {
+    "id": "chair/chair_0949.ply",
+    "shard": 1,
+    "index": 257,
+    "label": 8,
+    "selection_hash": "037792c1d8286ecacab1a27b510527abcb04e22fc3d15bc1272fa96bf024c47c"
+  },
+  {
+    "id": "chair/chair_0945.ply",
+    "shard": 0,
+    "index": 1630,
+    "label": 8,
+    "selection_hash": "043dc4cf90b8bcff734058bd3935862ff0660a7260775772b387f884fa2dfa9e"
+  },
+  {
+    "id": "chair/chair_0947.ply",
+    "shard": 0,
+    "index": 941,
+    "label": 8,
+    "selection_hash": "0b18f6be3da56d48462618ad7d079d32d7c4fbf3448e48a302a3f518c039a741"
+  },
+  {
+    "id": "cone/cone_0184.ply",
+    "shard": 1,
+    "index": 266,
+    "label": 9,
+    "selection_hash": "01c8603182e0a3105198fed1d526e3e830bb15d43582e7cca61797e3f59bf961"
+  },
+  {
+    "id": "cone/cone_0173.ply",
+    "shard": 0,
+    "index": 558,
+    "label": 9,
+    "selection_hash": "04c0edbb83c2bcd9c0a8d7a4ce1a08e47ad2565d767ae66e71b58be3478e4f79"
+  },
+  {
+    "id": "cone/cone_0176.ply",
+    "shard": 0,
+    "index": 868,
+    "label": 9,
+    "selection_hash": "0d4c5b55c467581f8223f9121fe010ac18ac75d694e3a79cca0ca2f4c6e9af8a"
+  },
+  {
+    "id": "cup/cup_0081.ply",
+    "shard": 1,
+    "index": 322,
+    "label": 10,
+    "selection_hash": "09077382adf2e66886e6556a23fde4313b1ad2ae08f3271402823e4c4413e01a"
+  },
+  {
+    "id": "cup/cup_0092.ply",
+    "shard": 0,
+    "index": 252,
+    "label": 10,
+    "selection_hash": "0d33c8cd49216a5c9f7c5e6623228ecf2f86cfd598f33cbb68a086924c63a40f"
+  },
+  {
+    "id": "cup/cup_0096.ply",
+    "shard": 1,
+    "index": 136,
+    "label": 10,
+    "selection_hash": "1b586ed2138a9378cd4b29c54e5b9f5ce99b3013b119b5bb2a3b01972825ff9b"
+  },
+  {
+    "id": "curtain/curtain_0151.ply",
+    "shard": 0,
+    "index": 1588,
+    "label": 11,
+    "selection_hash": "02bce3ea614869fb22573a9fa07c9d993f3c9e90140ee0638125171e41f94ffe"
+  },
+  {
+    "id": "curtain/curtain_0148.ply",
+    "shard": 0,
+    "index": 1729,
+    "label": 11,
+    "selection_hash": "0d1895da15b9bd5c5bed50488bd8f9a64d6ac14567466cfa673c63f51fe3657d"
+  },
+  {
+    "id": "curtain/curtain_0152.ply",
+    "shard": 0,
+    "index": 226,
+    "label": 11,
+    "selection_hash": "1c8814ab5b8aaf2905d8a293c46e46dec1635ba13298e672b523defe7d8640c5"
+  },
+  {
+    "id": "desk/desk_0240.ply",
+    "shard": 0,
+    "index": 1848,
+    "label": 12,
+    "selection_hash": "018ec114df385d2457dad761f03dccbdeade9889ac2b496dcf0ece9edbe9f8ab"
+  },
+  {
+    "id": "desk/desk_0271.ply",
+    "shard": 0,
+    "index": 387,
+    "label": 12,
+    "selection_hash": "02b99106719a359956999934ea66203f20e91b71f3df90158fb9ada81b5a38bd"
+  },
+  {
+    "id": "desk/desk_0249.ply",
+    "shard": 1,
+    "index": 112,
+    "label": 12,
+    "selection_hash": "03bb30b82330cea393d1e05aa28447ddcac4a80da4b2d20dd54c96fc428c955a"
+  },
+  {
+    "id": "door/door_0128.ply",
+    "shard": 0,
+    "index": 606,
+    "label": 13,
+    "selection_hash": "04b58c812f1adcd04cf43997334d3784437bddcf8554476d30151fee665c5268"
+  },
+  {
+    "id": "door/door_0110.ply",
+    "shard": 1,
+    "index": 127,
+    "label": 13,
+    "selection_hash": "05f4df31c1e0e8413ac9beec4eec4efbed5b946ea7cd4dc0f58529830afebd60"
+  },
+  {
+    "id": "door/door_0124.ply",
+    "shard": 0,
+    "index": 938,
+    "label": 13,
+    "selection_hash": "0f5cb7fee32ca4500a2c7871cfb1243cced927d8dcbfc1b21e3c8b3337938290"
+  },
+  {
+    "id": "dresser/dresser_0210.ply",
+    "shard": 0,
+    "index": 338,
+    "label": 14,
+    "selection_hash": "0588a2313cc5a3fa206e4de11aebbcc8c60fe0dca0929b8e2175bf1ac05edd1c"
+  },
+  {
+    "id": "dresser/dresser_0251.ply",
+    "shard": 0,
+    "index": 1586,
+    "label": 14,
+    "selection_hash": "07910b01abdf2f3463ea070690e9ab36b7cdd70a5877e864e7c2ae01744021e8"
+  },
+  {
+    "id": "dresser/dresser_0238.ply",
+    "shard": 0,
+    "index": 156,
+    "label": 14,
+    "selection_hash": "07ae919290e9eb9cbacbfac6d8b7e1078271d305b3fd88d266cfbdaf929d5f3c"
+  },
+  {
+    "id": "flower_pot/flower_pot_0155.ply",
+    "shard": 1,
+    "index": 307,
+    "label": 15,
+    "selection_hash": "0d72c563e6fdbc7ccb4eb3775e3110209dc15655ce41af25018a2e295bbdf173"
+  },
+  {
+    "id": "flower_pot/flower_pot_0160.ply",
+    "shard": 0,
+    "index": 462,
+    "label": 15,
+    "selection_hash": "1338e3c42aab4d15a279a8c2d3171a0305938271c40ad9ec73c5995a956cd659"
+  },
+  {
+    "id": "flower_pot/flower_pot_0163.ply",
+    "shard": 0,
+    "index": 222,
+    "label": 15,
+    "selection_hash": "19aa7ae0b9fa52b63bb3f2af1185740bdce5a8c5b3cb8868eaf916910d75e220"
+  },
+  {
+    "id": "glass_box/glass_box_0217.ply",
+    "shard": 1,
+    "index": 62,
+    "label": 16,
+    "selection_hash": "02b0ea6cd022afa54afb45d813c0f5826e3f538a5b0c10bf58d8eabc34a9ca21"
+  },
+  {
+    "id": "glass_box/glass_box_0178.ply",
+    "shard": 0,
+    "index": 1526,
+    "label": 16,
+    "selection_hash": "053805a1f6aaf3a6caad7bb7134a19eeba94acf9e3bb6942783f36880c188c02"
+  },
+  {
+    "id": "glass_box/glass_box_0215.ply",
+    "shard": 0,
+    "index": 884,
+    "label": 16,
+    "selection_hash": "07ac821366462fe061de77de654c395086a5bb7be80d981d34c3d3adc4c03568"
+  },
+  {
+    "id": "guitar/guitar_0161.ply",
+    "shard": 0,
+    "index": 379,
+    "label": 17,
+    "selection_hash": "00126ffdc98d4aa76e974d27e75de38cb4b5cb1eba4a1d7a309b68d5a8c4c0be"
+  },
+  {
+    "id": "guitar/guitar_0209.ply",
+    "shard": 1,
+    "index": 296,
+    "label": 17,
+    "selection_hash": "00c3a9f081695d2bf38954161f9d7d8f0392249e2d790025b360d9d66764b31d"
+  },
+  {
+    "id": "guitar/guitar_0196.ply",
+    "shard": 0,
+    "index": 507,
+    "label": 17,
+    "selection_hash": "03969dc6b11504462de853cf4d9f1b8ca21f5462c0c6e5dc788da596e1d93234"
+  },
+  {
+    "id": "keyboard/keyboard_0151.ply",
+    "shard": 0,
+    "index": 363,
+    "label": 18,
+    "selection_hash": "022033a552a2561ed7ff50fc1f921c0acadc7e0b54df539bafabde47337750c6"
+  },
+  {
+    "id": "keyboard/keyboard_0148.ply",
+    "shard": 0,
+    "index": 189,
+    "label": 18,
+    "selection_hash": "0a30f86252ca56f6c0996744bb791169a6040b4b2edf201f207038f58fe94570"
+  },
+  {
+    "id": "keyboard/keyboard_0154.ply",
+    "shard": 0,
+    "index": 1250,
+    "label": 18,
+    "selection_hash": "1def8758f9a70ff845d32d9330b7ce42fe2f0d7cbb7f126de05ce7a0bfb8ad62"
+  },
+  {
+    "id": "lamp/lamp_0142.ply",
+    "shard": 0,
+    "index": 1366,
+    "label": 19,
+    "selection_hash": "06c3ad82f51bd458ec244fdcb14dff0a13956d0c234bb53a392c25bb2e9de60f"
+  },
+  {
+    "id": "lamp/lamp_0139.ply",
+    "shard": 1,
+    "index": 6,
+    "label": 19,
+    "selection_hash": "0bea72b1e18803f63b7880721ef5f1915a5c056034d100661f3e1e5e8ffa67ba"
+  },
+  {
+    "id": "lamp/lamp_0130.ply",
+    "shard": 0,
+    "index": 1086,
+    "label": 19,
+    "selection_hash": "1e87e8ad1658849f23039fe5debfdb3f5ee04ebac0b1e0672e061e8e4f6770f2"
+  },
+  {
+    "id": "laptop/laptop_0166.ply",
+    "shard": 1,
+    "index": 145,
+    "label": 20,
+    "selection_hash": "081c2502a9f081e0ed541b34e1cd289452c9fb31d8dbe043e1dc109cf3d2502e"
+  },
+  {
+    "id": "laptop/laptop_0154.ply",
+    "shard": 1,
+    "index": 225,
+    "label": 20,
+    "selection_hash": "08c1f5e04cd9fabdb6b08dabb1293aa301fc492e96ce6ea9544e729e0b6f81e6"
+  },
+  {
+    "id": "laptop/laptop_0167.ply",
+    "shard": 0,
+    "index": 1828,
+    "label": 20,
+    "selection_hash": "169a7329af5fc81fa5597765b4dbc9074243207d358727d908470f432c0c5c84"
+  },
+  {
+    "id": "mantel/mantel_0296.ply",
+    "shard": 1,
+    "index": 263,
+    "label": 21,
+    "selection_hash": "013dacd3b0856d59da83da4f1243fd42622a9c00fb048db67161ca6660cadbb4"
+  },
+  {
+    "id": "mantel/mantel_0332.ply",
+    "shard": 1,
+    "index": 184,
+    "label": 21,
+    "selection_hash": "041cbd8f9b28646bf3e2e06b979f594896fbe61a77c71ed0af9263394ac5582d"
+  },
+  {
+    "id": "mantel/mantel_0314.ply",
+    "shard": 0,
+    "index": 944,
+    "label": 21,
+    "selection_hash": "063665642aca90d58b9b497fc30de7f081354d436762882168db13c1309d348e"
+  },
+  {
+    "id": "monitor/monitor_0525.ply",
+    "shard": 0,
+    "index": 1015,
+    "label": 22,
+    "selection_hash": "03990bbcc9038af62ea08e5e7ea2e572a1ed9ea1db7dd64fd25591d1b155472f"
+  },
+  {
+    "id": "monitor/monitor_0515.ply",
+    "shard": 0,
+    "index": 457,
+    "label": 22,
+    "selection_hash": "03ed939c001b9aaa88dab82c7b76a19808e326582d00928c53e45dd41b111602"
+  },
+  {
+    "id": "monitor/monitor_0544.ply",
+    "shard": 1,
+    "index": 118,
+    "label": 22,
+    "selection_hash": "04f0a9076f8fd1372c01deaa79dab33f810394eb0a708447d1f1848ee900b67b"
+  },
+  {
+    "id": "night_stand/night_stand_0282.ply",
+    "shard": 0,
+    "index": 1460,
+    "label": 23,
+    "selection_hash": "01774c53bbc746cee8baf05c110f135784e7263bd8e493380e7e4b3eccef4b3b"
+  },
+  {
+    "id": "night_stand/night_stand_0235.ply",
+    "shard": 1,
+    "index": 304,
+    "label": 23,
+    "selection_hash": "0571935b3e0e2f0cdea0f904c24292398a76fcae94f670e091a0ee87e23bfd43"
+  },
+  {
+    "id": "night_stand/night_stand_0241.ply",
+    "shard": 0,
+    "index": 274,
+    "label": 23,
+    "selection_hash": "09020e59c771060a9773c7bd7b020f33eae3056c526a489c50983301659bb1b1"
+  },
+  {
+    "id": "person/person_0107.ply",
+    "shard": 1,
+    "index": 77,
+    "label": 24,
+    "selection_hash": "17f7a19cc4374b8960b96166ae231eff2659191b9a15f6d0af55cf01b1d7fb58"
+  },
+  {
+    "id": "person/person_0099.ply",
+    "shard": 0,
+    "index": 1417,
+    "label": 24,
+    "selection_hash": "1e726c8388f681cd0305b718cfbca769f1a28ffe7de9d05ae5b53ab25d49ef6b"
+  },
+  {
+    "id": "person/person_0100.ply",
+    "shard": 0,
+    "index": 905,
+    "label": 24,
+    "selection_hash": "25521c5003c0686e86de60e0f2ab9f9bfb5ecb3c2702379249f6b26d484bd566"
+  },
+  {
+    "id": "piano/piano_0263.ply",
+    "shard": 0,
+    "index": 1350,
+    "label": 25,
+    "selection_hash": "071f54ea8ead54349fa719a18e3658be65bbf9a471feae043d0d9f1badc74499"
+  },
+  {
+    "id": "piano/piano_0313.ply",
+    "shard": 0,
+    "index": 1986,
+    "label": 25,
+    "selection_hash": "0f7635b3582aa744a76d3155ba4b2cb3cb48517158d6a6c5f0ef139074bdd2c5"
+  },
+  {
+    "id": "piano/piano_0286.ply",
+    "shard": 1,
+    "index": 395,
+    "label": 25,
+    "selection_hash": "12c42fb778c24e642776861b51b0401cde20348b161ac07194861a7d9547a86d"
+  },
+  {
+    "id": "plant/plant_0249.ply",
+    "shard": 0,
+    "index": 790,
+    "label": 26,
+    "selection_hash": "00e315ab958e8ac9a12e8fb8d89cd6b517bd65e91e4f0a84639a426f35de9d4d"
+  },
+  {
+    "id": "plant/plant_0330.ply",
+    "shard": 0,
+    "index": 1654,
+    "label": 26,
+    "selection_hash": "0977e4d51868c868c9f15208dddfbbece081dd7f2e321b8f49667a10bd3fb9ae"
+  },
+  {
+    "id": "plant/plant_0310.ply",
+    "shard": 0,
+    "index": 215,
+    "label": 26,
+    "selection_hash": "0a9cd0d1f1a4b15ffb67968cd82f1072c39c0988070752ba92a945c95aa311c7"
+  },
+  {
+    "id": "radio/radio_0124.ply",
+    "shard": 0,
+    "index": 417,
+    "label": 27,
+    "selection_hash": "05583bbc353747f7d8fd35b2e59b52bd56cb4d770f2fadcbf34407a2886dac58"
+  },
+  {
+    "id": "radio/radio_0122.ply",
+    "shard": 0,
+    "index": 1994,
+    "label": 27,
+    "selection_hash": "08fd91a7dd4dc6c05f4f0b43a80ae47f505bb654e0126273a5442954d6adb50a"
+  },
+  {
+    "id": "radio/radio_0118.ply",
+    "shard": 0,
+    "index": 1749,
+    "label": 27,
+    "selection_hash": "0ab04f7bb536b9546f08d5363bae39bd166a638d39da335261b81b4b6417126e"
+  },
+  {
+    "id": "range_hood/range_hood_0189.ply",
+    "shard": 0,
+    "index": 1480,
+    "label": 28,
+    "selection_hash": "000684eccafb3b40285fd5a68cff527b4dd9e5025a378eb8aa896c18cf163b90"
+  },
+  {
+    "id": "range_hood/range_hood_0150.ply",
+    "shard": 0,
+    "index": 960,
+    "label": 28,
+    "selection_hash": "06c1c294316e2247ff94eeea4ee17dba549d4cd57ea36f06988f57e68d60a283"
+  },
+  {
+    "id": "range_hood/range_hood_0160.ply",
+    "shard": 0,
+    "index": 967,
+    "label": 28,
+    "selection_hash": "0d4ba766a6cdc8dbe7f12515cfba029bd62519da47b0c0f09c7f0f8b6d8bb10b"
+  },
+  {
+    "id": "sink/sink_0138.ply",
+    "shard": 1,
+    "index": 235,
+    "label": 29,
+    "selection_hash": "0b9c2e7d29e4b427c08723651df5cc7058650337926304b3806d9de7b7e66a55"
+  },
+  {
+    "id": "sink/sink_0147.ply",
+    "shard": 0,
+    "index": 378,
+    "label": 29,
+    "selection_hash": "0ce267f9be7cb04a7fddc358594d9ddde28214699bf506e8a852db74b339057b"
+  },
+  {
+    "id": "sink/sink_0139.ply",
+    "shard": 0,
+    "index": 781,
+    "label": 29,
+    "selection_hash": "10445138ad5c6386b4305e4a7947929bb148155ade674f6efdb465c840b9a9e4"
+  },
+  {
+    "id": "sofa/sofa_0752.ply",
+    "shard": 0,
+    "index": 97,
+    "label": 30,
+    "selection_hash": "00f46238582ad3f287b5c3c0531e7592e99aed21fad1cce566dcd9b59c3e36b4"
+  },
+  {
+    "id": "sofa/sofa_0726.ply",
+    "shard": 0,
+    "index": 1163,
+    "label": 30,
+    "selection_hash": "01f5f036023e531ac509b7d0706570f38f767ccf31adb900f8d549afe1d8887f"
+  },
+  {
+    "id": "sofa/sofa_0725.ply",
+    "shard": 0,
+    "index": 339,
+    "label": 30,
+    "selection_hash": "02daef5d6cb212f683c20b82fa2baf064e0bc48cd74f0c994c3bc0a7df8d0db3"
+  },
+  {
+    "id": "stairs/stairs_0142.ply",
+    "shard": 0,
+    "index": 626,
+    "label": 31,
+    "selection_hash": "03f83d0ab6e329182215dc4a41bae1a5b1ae9cc61387845c34ae632256f8fb94"
+  },
+  {
+    "id": "stairs/stairs_0127.ply",
+    "shard": 0,
+    "index": 943,
+    "label": 31,
+    "selection_hash": "0768341084b948bba0dab5d0ab071abf71b5de7afcd70f05cd3145697f1e36f6"
+  },
+  {
+    "id": "stairs/stairs_0134.ply",
+    "shard": 1,
+    "index": 303,
+    "label": 31,
+    "selection_hash": "0e08f12a27e630531ed04dac6e8a9069302096ee20f0827c6e82c38c9e863406"
+  },
+  {
+    "id": "stool/stool_0093.ply",
+    "shard": 0,
+    "index": 271,
+    "label": 32,
+    "selection_hash": "01305fe009eee30774b9441f62c2e6e5a7a491e482d61883c8d7d1c9ed978f19"
+  },
+  {
+    "id": "stool/stool_0096.ply",
+    "shard": 1,
+    "index": 29,
+    "label": 32,
+    "selection_hash": "0e22f7792a536aa8bdd5173b5c061272dec19b87b0c76e5d23aa3b8c18c6e6e4"
+  },
+  {
+    "id": "stool/stool_0092.ply",
+    "shard": 0,
+    "index": 1275,
+    "label": 32,
+    "selection_hash": "19bff59946ece1becb6f089150931ea1812ba119c00f2fa72dc99ccd6723f0e2"
+  },
+  {
+    "id": "table/table_0446.ply",
+    "shard": 1,
+    "index": 182,
+    "label": 33,
+    "selection_hash": "0061533620ea3a26c7b8ffda7dd34ad19bcce8f1ae7c1e63d66b6b312fd74d73"
+  },
+  {
+    "id": "table/table_0452.ply",
+    "shard": 0,
+    "index": 1158,
+    "label": 33,
+    "selection_hash": "09b9664fc5cfd79a58e0f7d240097c7e5e5e0f61db4e7bd514bafd50be9caebc"
+  },
+  {
+    "id": "table/table_0398.ply",
+    "shard": 0,
+    "index": 1946,
+    "label": 33,
+    "selection_hash": "0e40be2a62253c43246ebd83d28e6011de1e8ca826d3b7be55803f812ab9986d"
+  },
+  {
+    "id": "tent/tent_0164.ply",
+    "shard": 0,
+    "index": 265,
+    "label": 34,
+    "selection_hash": "10ca67d309feb2b7ed01cb22558ae81b6682b3fe29b8b92b92c9e6f20bb9fa89"
+  },
+  {
+    "id": "tent/tent_0179.ply",
+    "shard": 0,
+    "index": 751,
+    "label": 34,
+    "selection_hash": "1cc8cd0bff00ab1085a6b0b70d265c50dd47fb05752316268b1e4700474057b5"
+  },
+  {
+    "id": "tent/tent_0166.ply",
+    "shard": 0,
+    "index": 1914,
+    "label": 34,
+    "selection_hash": "47c5b1a0b1b1ce43a35aa6c424afd2fbef9f39ddf1f79a1de1602516b8fc0f57"
+  },
+  {
+    "id": "toilet/toilet_0409.ply",
+    "shard": 0,
+    "index": 1331,
+    "label": 35,
+    "selection_hash": "01bbb9a8ba683591bfd3cc44c664cfc0b8f401c557df4536c1733dd608ea52ed"
+  },
+  {
+    "id": "toilet/toilet_0435.ply",
+    "shard": 0,
+    "index": 64,
+    "label": 35,
+    "selection_hash": "020ac1193ea90c5df575643148b0a6f59f190533c84dab8e1e865dd2be438512"
+  },
+  {
+    "id": "toilet/toilet_0366.ply",
+    "shard": 1,
+    "index": 97,
+    "label": 35,
+    "selection_hash": "0ad5cb47b18d750764c1899336312b553b313c4032c30496ab159ffc1b7b97f9"
+  },
+  {
+    "id": "tv_stand/tv_stand_0353.ply",
+    "shard": 0,
+    "index": 76,
+    "label": 36,
+    "selection_hash": "0265d0b48e91c45e9586393ce0f7f49e69e0ee00e24838822d5ea702427f5959"
+  },
+  {
+    "id": "tv_stand/tv_stand_0356.ply",
+    "shard": 0,
+    "index": 785,
+    "label": 36,
+    "selection_hash": "047656431641beb8d25b2e1f4719a538df125db1af16327327c953962c25745b"
+  },
+  {
+    "id": "tv_stand/tv_stand_0361.ply",
+    "shard": 0,
+    "index": 2029,
+    "label": 36,
+    "selection_hash": "04c95363da7caf2e3bbac0724d27b9baf531364c5b27f957a670a2348ead508c"
+  },
+  {
+    "id": "vase/vase_0526.ply",
+    "shard": 1,
+    "index": 243,
+    "label": 37,
+    "selection_hash": "0507a794d68440fa366c6bce00b89af3913ef33b0d636dc75cb39f8dc042b134"
+  },
+  {
+    "id": "vase/vase_0523.ply",
+    "shard": 0,
+    "index": 890,
+    "label": 37,
+    "selection_hash": "0657e370620e4552b2c497d2eaf946abb090457b8871d04651320081ab4186f4"
+  },
+  {
+    "id": "vase/vase_0560.ply",
+    "shard": 0,
+    "index": 1706,
+    "label": 37,
+    "selection_hash": "0c2b5460abff5bcea8f7f24abcbe1a4eea29276f1f80bf49c3142e29cd359ec6"
+  },
+  {
+    "id": "wardrobe/wardrobe_0091.ply",
+    "shard": 0,
+    "index": 1028,
+    "label": 38,
+    "selection_hash": "0422349f8f790da4db026c319c66552dbf6a23f2acfa01319725fec0c3335987"
+  },
+  {
+    "id": "wardrobe/wardrobe_0105.ply",
+    "shard": 0,
+    "index": 61,
+    "label": 38,
+    "selection_hash": "093787d3aaa49f9b12462ad47dfa016b043a3dff72b1e61b126b47c37d7cb6e2"
+  },
+  {
+    "id": "wardrobe/wardrobe_0104.ply",
+    "shard": 1,
+    "index": 275,
+    "label": 38,
+    "selection_hash": "117640da188abc262db4503372a331b46837eeb3c49c8f6375b263f5667d8a9c"
+  },
+  {
+    "id": "xbox/xbox_0108.ply",
+    "shard": 0,
+    "index": 1900,
+    "label": 39,
+    "selection_hash": "0f6ea9801053f4362a47131b4b74891b79bf2f8b60076ca4df125c8ccdd5549c"
+  },
+  {
+    "id": "xbox/xbox_0104.ply",
+    "shard": 0,
+    "index": 719,
+    "label": 39,
+    "selection_hash": "2718fe7ca73eddbca5903343c1a03241a663a50a623b5aec39bda34e821b135c"
+  },
+  {
+    "id": "xbox/xbox_0106.ply",
+    "shard": 0,
+    "index": 1379,
+    "label": 39,
+    "selection_hash": "286a7149fcb3baf55cc289c3ea5f6b9f9afb0f5f85dc7de66712ee9f91756357"
+  }
+]

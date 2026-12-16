@@ -1,0 +1,68 @@
+{
+  "original": {
+    "preserved": 120,
+    "top1_matches": 120,
+    "correct": 101,
+    "mean_points": 1024.0,
+    "max_abs_error": 0.0
+  },
+  "final_frozen": {
+    "preserved": 120,
+    "top1_matches": 120,
+    "correct": 101,
+    "mean_points": 334.5083333333333,
+    "max_abs_error": 6.9141387939453125e-06
+  },
+  "final": {
+    "preserved": 0,
+    "top1_matches": 119,
+    "correct": 100,
+    "mean_points": 334.5083333333333,
+    "max_abs_error": 0.20980381965637207
+  },
+  "cascade": {
+    "preserved": 120,
+    "top1_matches": 120,
+    "correct": 101,
+    "mean_points": 578.125,
+    "max_abs_error": 0.0
+  },
+  "uniform_final": {
+    "preserved": 0,
+    "top1_matches": 114,
+    "correct": 100,
+    "mean_points": 334.5083333333333,
+    "max_abs_error": 5.712843894958496
+  },
+  "uniform_cascade": {
+    "preserved": 0,
+    "top1_matches": 116,
+    "correct": 97,
+    "mean_points": 578.125,
+    "max_abs_error": 3.7664954662323
+  },
+  "fps_final": {
+    "preserved": 0,
+    "top1_matches": 118,
+    "correct": 101,
+    "mean_points": 334.5083333333333,
+    "max_abs_error": 3.062405824661255
+  },
+  "fps_cascade": {
+    "preserved": 0,
+    "top1_matches": 119,
+    "correct": 100,
+    "mean_points": 578.125,
+    "max_abs_error": 1.732121467590332
+  },
+  "primary": {
+    "difference": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "fixes": 120,
+    "losses": 0,
+    "ties": 0
+  }
+}

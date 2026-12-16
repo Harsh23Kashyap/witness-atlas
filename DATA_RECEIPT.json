@@ -1,0 +1,8 @@
+{
+  "url": "https://huggingface.co/datasets/Msun/modelnet40/resolve/d5dc795541800feeb7a4b3bd3142729a0d2adf7a/modelnet40_ply_hdf5_2048.zip",
+  "bytes": 435335111,
+  "sha256": "f01b8189281fae5790e39deb9f3eca86e446b771bdc665c6ad05f28d039b20e7",
+  "md5": "5ae9e37d1527ff1500e41a7e9e2d50e4",
+  "expected_md5": "5ae9e37d1527ff1500e41a7e9e2d50e4",
+  "use": "private research acquisition; no redistribution license assumed"
+}

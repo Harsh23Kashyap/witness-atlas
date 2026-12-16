@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "records": 120,
+  "arms": 960,
+  "functional_logit_max_abs_difference": 7.867813110351562e-06,
+  "scope": "Independent direct torch-functional forward and witness/summary check; same Torch primitives and converted checkpoint, not an independent checkpoint conversion audit",
+  "raw_sha256": "f1b89600121514b9dcebbe0bdeb6633842215a706c676c20a0bcefbe8d1c0910"
+}

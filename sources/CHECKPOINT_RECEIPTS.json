@@ -1,0 +1,20 @@
+[
+  {
+    "path": "checkpoint-card.md",
+    "url": "https://huggingface.co/torch-pointcloud/pointnet.modelnet40.jiawei-ren/resolve/5a8d19dab6e031ba8daed747ab11d12572450636/README.md",
+    "bytes": 2819,
+    "sha256": "1a93e152a3634eb7b89d1550d85bc7edc2ff0f09778265cb93c2c79000ee6808"
+  },
+  {
+    "path": "checkpoint-config.json",
+    "url": "https://huggingface.co/torch-pointcloud/pointnet.modelnet40.jiawei-ren/resolve/5a8d19dab6e031ba8daed747ab11d12572450636/config.json",
+    "bytes": 1265,
+    "sha256": "44b450734f66eb767ae2a93062ae05d97f1259e219e7e4c3b3d2b758a3adca04"
+  },
+  {
+    "path": "model.safetensors",
+    "url": "https://huggingface.co/torch-pointcloud/pointnet.modelnet40.jiawei-ren/resolve/5a8d19dab6e031ba8daed747ab11d12572450636/model.safetensors",
+    "bytes": 13945324,
+    "sha256": "db9ed60476c78dfc60ed294d3d644e4b149d054b96902cd6ece09599dcca0762"
+  }
+]

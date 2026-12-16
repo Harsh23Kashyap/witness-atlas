@@ -1,0 +1,17 @@
+{
+  "files": {
+    "PROTOCOL.md": "7987e9ad4175972c95ce1bebbd1337a9148a2a959cae6c2923a7f31fce23513a",
+    "COHORT.json": "592b004d408a6d3611f6406bd513c585bd1b5998e4b65a605acf70ae85a154fc",
+    "DATA_RECEIPT.json": "88c5cc9bd67bf2933109fda40936a85bf6670248f314d287cd89b77832ed90f3",
+    "scripts/check_model.py": "1cc21581e4fc45deca917e89f4d665894aadfcf9149d4c29706800e06466ab20",
+    "scripts/run_study.py": "3303b6287d17e17af852d86e97459445ab56440b6af71ba5fa6d5eeba512c100",
+    "sources/pointcloud-pointnet.py": "959996458d9bb5e94a2c3079975563039fb9f8ba5783f082fa6bb152106ebedc",
+    "sources/pointcloud-tnet.py": "a0726066b48f0267a8963cff24cbab395335f3543ea44e328ea75c04eb9b4aa5",
+    "sources/checkpoint-config.json": "44b450734f66eb767ae2a93062ae05d97f1259e219e7e4c3b3d2b758a3adca04",
+    "sources/CHECKPOINT_RECEIPTS.json": "582b3e7788bf5a3eb0e7bc3edef31fa2fb0bec7a5ff84582fccde7174c4021a5",
+    "analysis/raw.jsonl": "f1b89600121514b9dcebbe0bdeb6633842215a706c676c20a0bcefbe8d1c0910",
+    "analysis/terminal.json": "bcd57056909ac5a2b4d6bad2037a6ce0fd6d37858c933e7bf3721d2ad76acc05",
+    "analysis/summary.json": "b5e2c70eb7b4c60b8322e413d6b5826cd17eb5a20d20928adad5a89434a2e750",
+    "analysis/independent-validation.json": "bb9e57d0be480418ff215ac0c4eca411c6ce8feb51366381f9a5b5135883d024"
+  }
+}
